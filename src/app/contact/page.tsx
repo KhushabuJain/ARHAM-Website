@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   ],
 };
 
-const CONTACT_PHONE = "8208234742";
+const CONTACT_PHONE = "8866019264";
 const CONTACT_EMAIL = "ho@arhamdesign.com";
 
 const OFFICE_ADDRESS =

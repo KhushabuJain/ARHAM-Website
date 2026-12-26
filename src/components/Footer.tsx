@@ -241,6 +241,7 @@ export default function Footer() {
           </div>
         </div>
 
+       
         {/* Bottom Bar */}
         <div className="mt-16 pt-7 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-slate-500 text-center sm:text-left">
@@ -254,12 +255,21 @@ export default function Footer() {
             Engineering Solutions. Built on Trust.
           </Link>
 
-          <Link
-            href="/"
-            className="text-xs text-slate-400 hover:text-white transition-colors"
-          >
-            Back to Home ↑
-          </Link>
+          <div className="flex items-center gap-5">
+            <Link
+              href="/admin"
+              className="text-xs text-slate-500 hover:text-blue-300 transition-colors"
+            >
+              Admin Login
+            </Link>
+
+            <Link
+              href="/"
+              className="text-xs text-slate-400 hover:text-white transition-colors"
+            >
+              Back to Home ↑
+            </Link>
+          </div>
         </div>
       </div>
     </footer>
